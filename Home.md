@@ -1,4 +1,4 @@
-Welcome to the omniva-magento-2.1 wiki!
+Welcome to the omniva-magento-2.0 wiki!
 
 [Parsisiųsti diegimo instrukcija (PDF)](https://mijora.ams3.digitaloceanspaces.com/omniva%20magento%202_1.pdf)
 
