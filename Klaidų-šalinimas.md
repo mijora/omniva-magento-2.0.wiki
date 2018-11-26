@@ -3,7 +3,7 @@
 
 Susidurus su omnivos modulio klaidomis kreiptis su įvardintos klaidos aprašymu, bei jų šalinimui reikalingi šie opencart duomenys.
 
-* Magento versija pvz (Magento 2.1.0.0).
+* Magento versija pvz (Magento 2.0.0.0).
 * Klaidos aprašymas (data, aplinkybės, pobūdis)
 
 ### Sistemos prisijungimai klaidai šalinti:
